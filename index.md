@@ -12,7 +12,7 @@
 
 ### Team Leader/带头人
 
-![吴海锋教授](WuHaifeng.jpg)
+<img src="WuHaifeng.jpg" alt="吴海锋教授" width="102">
 
 吴海锋，工学博士，现为云南民族大学电气信息工程学院教授、学术委员会主任，博士生导师，云南省中青年学术带头人，云南省委联系专家，云南省高校智能传感网与信息系统创新团队带头人，云南民族大学信息与通信工程学科特聘教授，云南民族大学高层次人才“南菁计划优秀英才”、云南省通信学会理事。长期从事信号处理与机器学习研究，主持国家自然科学基金3项、省部级重点、面上项目2项，一作/通讯作者发表IEEE Trans./Journal等顶刊论文10余篇，主持获云南省自然科学奖三等奖1项。相关成果得到国内相关专家的高度评价：达到国内领先水平，获省自然科学奖。业绩受业內认可，多机构聘为专家：长江学者评议专家，全国研究生教育评估检测专家，国家自科基金评审专家，省工业信息化咨询专家，省重点领域科技计划、科技奖评审专家，省通信/网信正高工程师评审委员，“挑战杯”省评审委员。
 
@@ -35,7 +35,7 @@
 
 ### Selected Publication/论文
 - 2026
-   - H. Wu, J. Tang and Y. Zeng, "Estimand‐Relative Auditing and Specification Uncertainty in Parametric Empirical Bayes for Repeated‐Measures Dynamic Causal Modelling," in Human Brain Mapping, vol. 47, no. 18, e70705, 2026, doi: 10.1002/hbm.70705. ([pdf](./paper/wu-tang-zeng-2026-hbm.pdf))
+   - H. Wu, J. Tang and Y. Zeng, "Estimand‐Relative Auditing and Specification Uncertainty in Parametric Empirical Bayes for Repeated‐Measures Dynamic Causal Modelling," in Human Brain Mapping, vol. 47, no. 18, e70705, 2026, doi: 10.1002/hbm.70705. ([pdf](./paper/wu-tang-zeng-2026-hbm.pdf), [code](https://github.com/monk5469/posterior_contrast_peb))
    - H. Wu, J. Weng and Y. Zeng, "Classification of high-order functional connections in MCI: Matrix enhancement and Transformer dimensionality reduction," in Biomedical Signal Processing and Control, vol. 122, 110382, 2026, doi: 10.1016/j.bspc.2026.110382. ([期刊页面](https://doi.org/10.1016/j.bspc.2026.110382))
    - 吴海锋, 余文波, 曾玉, 杨江峰. 动态干扰下射频识别耦合认证的风险调控学习框架, 电子与信息学报, 2026, 48(5): 2288-2303, doi: 10.11999/JEIT251108. ([pdf](./paper/wu-yu-zeng-yang-2026-jeit.pdf))
 - 2025
