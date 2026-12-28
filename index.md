@@ -12,9 +12,9 @@
 
 ### Team Leader/带头人
 
-![Image](WuHaifeng.jpg)
+![吴海锋教授](WuHaifeng.jpg)
 
-吴海锋，男，1977年6月生，云南昆明人，云南省中青年学术带头人，云南省高校智能传感网与信息系统创新团队带头人，云南民族大学特聘教授，云南省通信学会理事。提出“导学共同体”教学方法：指导研究生分获省和校优秀硕士论文2 和7 篇，省研究生成果奖1 次，第一作者和通讯作者指导发表IEEE Trans电子计算机公认顶刊代表论著10余篇(中科院分区顶刊，中国计算机学会、中国自动化学会推荐A刊)；以“研哺教，教馈研”模式开展案例教学，获“伍达观”奖教金、“红云园丁奖”、“教师技能赛”和“优秀教师”等奖项，指导学生获省大创奖、大创国家级立项。一直从事信息学科研究，主持国家级项目3项，相关成果得到国内相关专家的高度评价：达到国内领先水平，获省自然科学奖。业绩受业內认可，多机构聘为专家：长江学者评议专家，全国研究生教育评估检测专家，国家自科基金评审专家，省工业信息化咨询专家，省重点领域科技计划、科技奖评审专家，省通信正高工程师评审委员，“挑战杯”省评审委员。
+吴海锋，工学博士，现为云南民族大学电气信息工程学院教授、学术委员会主任，博士生导师，云南省中青年学术带头人，云南省委联系专家，云南省高校智能传感网与信息系统创新团队带头人，云南民族大学信息与通信工程学科特聘教授，云南民族大学高层次人才“南菁计划优秀英才”、云南省通信学会理事。长期从事信号处理与机器学习研究，主持国家自然科学基金3项、省部级重点、面上项目2项，一作/通讯作者发表IEEE Trans./Journal等顶刊论文10余篇，主持获云南省自然科学奖三等奖1项。相关成果得到国内相关专家的高度评价：达到国内领先水平，获省自然科学奖。业绩受业內认可，多机构聘为专家：长江学者评议专家，全国研究生教育评估检测专家，国家自科基金评审专家，省工业信息化咨询专家，省重点领域科技计划、科技奖评审专家，省通信/网信正高工程师评审委员，“挑战杯”省评审委员。
 
 主要经历 | 
 ------------ | -------------
@@ -34,7 +34,13 @@
 ![Image](Interest.jpg)
 
 ### Selected Publication/论文
+- 2026
+   - H. Wu, J. Tang and Y. Zeng, "Estimand‐Relative Auditing and Specification Uncertainty in Parametric Empirical Bayes for Repeated‐Measures Dynamic Causal Modelling," in Human Brain Mapping, vol. 47, no. 18, e70705, 2026, doi: 10.1002/hbm.70705. ([pdf](./paper/wu-tang-zeng-2026-hbm.pdf))
+   - H. Wu, J. Weng and Y. Zeng, "Classification of high-order functional connections in MCI: Matrix enhancement and Transformer dimensionality reduction," in Biomedical Signal Processing and Control, vol. 122, 110382, 2026, doi: 10.1016/j.bspc.2026.110382. ([期刊页面](https://doi.org/10.1016/j.bspc.2026.110382))
+   - 吴海锋, 余文波, 曾玉, 杨江峰. 动态干扰下射频识别耦合认证的风险调控学习框架, 电子与信息学报, 2026, 48(5): 2288-2303, doi: 10.11999/JEIT251108. ([pdf](./paper/wu-yu-zeng-yang-2026-jeit.pdf))
 - 2025
+   - 吴海锋, 翁建明, 曾玉. 融合双阶段对齐协同脑图谱与ViT嵌入提炼的MCI高阶连接识别模型, 控制与决策, 2025, 40(12): 3713-3724, doi: 10.13195/j.kzyjc.2025.0682. ([pdf](./paper/wu-weng-zeng-2025-control-decision.pdf))
+   - H. Wu and C. Pu, "Functional Connectivity Imbalance Between Positive and Negative Networks in Mild Cognitive Impairment via Feature Selection," in Cognitive Computation, vol. 17, no. 1, 45, 2025, doi: 10.1007/s12559-024-10399-6. ([期刊页面](https://doi.org/10.1007/s12559-024-10399-6))
    - H. Wu, S. li and Y. Zeng, "Normalization and cross-entropy connectivity in brain disease classification" in iScience, vol. 28, 2025, December, doi: 10.1016/j.isci.2025.112226. ([pdf](./paper/2024lishunliang.pdf), [code](https://github.com/monk5469/Entropy))
 - 2024
    - H. Wu, X. Hu and Y. Zeng, "A fast dynamic causal modeling regression method for fMRI" in NeuroImage, vol. 304, 2024, December, doi: 10.1016/j.neuroimage.2024.120954. ([pdf](./paper/2024huxinhang.pdf), [code](https://github.com/monk5469/GSD))
@@ -118,9 +124,12 @@
 
 ![Image](202351.jpg)  ![Image](2024.jpg) 
 
-
+![人才培养照片一](fellowship-2026-01.jpg)  ![人才培养照片二](fellowship-2026-02.jpg)
 
 - 硕士生
+  - 2026级 黄雨菲，赵欢欢，杨丽琴，杨海清，伍雨彤，马鹏阳
+  - 2025级 伍宇虹，周馨雨，杨志宇，汪昊天
+  - 2024级 唐嘉，余文波，姜翔乘
   - 2023级 陈庆松，李苒，马骏，翁建明
   - 2022级 胡新航，李顺良，曹金荣，侯凯，王思远
   - 2021级 陈珂，涂中华，普崇荣，汪汗青，田建成，马佳
@@ -162,8 +171,11 @@
 
 # What's New/最新动态
 
-### March,2024
-![Image](new.gif).2024年云南民族大学“信息与通信工程”一级学科笔试成绩已公布，调剂与复试安排敬请关注 [云南民族大学电气信息工程学院](http://dxxy.ynni.edu.cn/)
+![新消息](new.gif) 云南民族大学“信息与通信工程”学硕、“电子信息”专硕的调剂与复试安排敬请关注 [云南民族大学电气信息工程学院](https://web.ymu.edu.cn/dqxxgc/)
+
+November, 2026 祝贺唐嘉的论文被Human Brain Mapping接受
+
+November, 2024 祝贺胡新航的论文被NeuroImage接受
 
 October,2023祝贺普崇荣论文被IEEE Transactions on Instrumentation and Measurement接受
 
