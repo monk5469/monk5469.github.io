@@ -39,9 +39,9 @@
    - H. Wu, J. Weng and Y. Zeng, "Classification of high-order functional connections in MCI: Matrix enhancement and Transformer dimensionality reduction," in Biomedical Signal Processing and Control, vol. 122, 110382, 2026, doi: 10.1016/j.bspc.2026.110382. ([期刊页面](https://doi.org/10.1016/j.bspc.2026.110382))
    - 吴海锋, 余文波, 曾玉, 杨江峰. 动态干扰下射频识别耦合认证的风险调控学习框架, 电子与信息学报, 2026, 48(5): 2288-2303, doi: 10.11999/JEIT251108. ([pdf](./paper/wu-yu-zeng-yang-2026-jeit.pdf))
 - 2025
-   - 吴海锋, 翁建明, 曾玉. 融合双阶段对齐协同脑图谱与ViT嵌入提炼的MCI高阶连接识别模型, 控制与决策, 2025, 40(12): 3713-3724, doi: 10.13195/j.kzyjc.2025.0682. ([pdf](./paper/wu-weng-zeng-2025-control-decision.pdf))
    - H. Wu and C. Pu, "Functional Connectivity Imbalance Between Positive and Negative Networks in Mild Cognitive Impairment via Feature Selection," in Cognitive Computation, vol. 17, no. 1, 45, 2025, doi: 10.1007/s12559-024-10399-6. ([期刊页面](https://doi.org/10.1007/s12559-024-10399-6))
    - H. Wu, S. li and Y. Zeng, "Normalization and cross-entropy connectivity in brain disease classification" in iScience, vol. 28, 2025, December, doi: 10.1016/j.isci.2025.112226. ([pdf](./paper/2024lishunliang.pdf), [code](https://github.com/monk5469/Entropy))
+   - 吴海锋, 翁建明, 曾玉. 融合双阶段对齐协同脑图谱与ViT嵌入提炼的MCI高阶连接识别模型, 控制与决策, 2025, 40(12): 3713-3724, doi: 10.13195/j.kzyjc.2025.0682. ([pdf](./paper/wu-weng-zeng-2025-control-decision.pdf))
 - 2024
    - H. Wu, X. Hu and Y. Zeng, "A fast dynamic causal modeling regression method for fMRI" in NeuroImage, vol. 304, 2024, December, doi: 10.1016/j.neuroimage.2024.120954. ([pdf](./paper/2024huxinhang.pdf), [code](https://github.com/monk5469/GSD))
 - 2023
