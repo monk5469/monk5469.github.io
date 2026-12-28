@@ -124,7 +124,10 @@
 
 ![Image](202351.jpg)  ![Image](2024.jpg) 
 
-![人才培养照片一](fellowship-2026-01.jpg)  ![人才培养照片二](fellowship-2026-02.jpg)
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; align-items: start;">
+  <img src="fellowship-2026-01.jpg" alt="人才培养照片一" width="426" height="320" style="display: block; width: 100%; height: auto;">
+  <img src="fellowship-2026-02.jpg" alt="人才培养照片二" width="425" height="319" style="display: block; width: 100%; height: auto;">
+</div>
 
 - 硕士生
   - 2026级 黄雨菲，赵欢欢，杨丽琴，杨海清，伍雨彤，马鹏阳
